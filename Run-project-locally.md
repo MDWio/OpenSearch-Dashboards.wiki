@@ -1,0 +1,25 @@
+### Setup project
+1. Clone the project
+   * `git clone https://github.com/MDWio/OpenSearch-Dashboards.git`
+2. Move to the project's directory
+   * `cd OpenSearch-Dashboards`
+3. Switch to supported node version
+   * `nvm use`
+4. Install yarn if it is not already done
+   * `npm i -g yarn`
+5. Replace [URL_TO_PLUGIN_ZIP] with the link to the opensearch-dashboards-plugin in /src/dev/build/tasks/os_packages/docker_generator/templates/Dockerfile.
+6. Replace 'OPENSEARCH_HOST', 'OPENSEARCH_USERNAME', 'OPENSEARCH_PASSWORD' in /config/opensearch_dashboards.yml
+7. Setup opensearch-dashboards-plugin for local development
+   - `cd plugins/`
+   - `git clone https://github.com/opensearch-project/security-dashboards-plugin.git`
+   - `cd security-dashboards-plugin`
+   - `yarn build`
+8. Install dependencies
+   - move to root directory `cd ../..` 
+   - `yarn osd bootstrap`
+9. Run the project (for the first run it compiles bundles, so the Dashboards will be ready in one minute, it happens only for the first start)
+   - `yarn start`
+
+### Notes
+- to clear all dependencies, use `yarn osd clear`
+- to get values for the 5th and 6th steps, ask administrator for them
