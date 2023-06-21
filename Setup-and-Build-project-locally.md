@@ -23,3 +23,12 @@
 ### Notes
 - to clear all dependencies, use `yarn osd clear`
 - to get values for the 5th and 6th steps, ask administrator for them
+
+### Build for Prod
+1. Build by the command. It can take around 10 minutes.
+   - `yarn run build --docker --release`
+2. Move to build docker directory
+   - `cd build/opensearch-dashboards-docker`
+3. Create zip (it also can be done via GUI)
+   - `zip -r opensearch-dashboards-docker-[new_version_number].zip ./`
+4. Send created zip to administrator to update Prod
