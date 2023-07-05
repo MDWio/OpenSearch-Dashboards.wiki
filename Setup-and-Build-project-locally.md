@@ -34,3 +34,7 @@
 3. Create zip (it also can be done via GUI)
    - `zip -r opensearch-dashboards-docker-[new_version_number].zip ./`
 4. Send created zip to administrator to update Prod
+
+### Troubleshooting
+- if you face error while commit, try to use this command `git commit --no-verify -m "commit message"`
+- if you face error while building or starting project, verify your python version is 3.8.x
