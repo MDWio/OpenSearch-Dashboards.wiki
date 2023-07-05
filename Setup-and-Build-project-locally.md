@@ -1,4 +1,4 @@
-### Setup project
+### Setup Project
 1. Clone the project
    * `git clone https://github.com/MDWio/OpenSearch-Dashboards.git`
 2. Move to the project's directory
@@ -20,8 +20,7 @@
    - move to root directory `cd ../..` 
    - `yarn osd bootstrap`
 10. Run the project (for the first run it compiles bundles, so the Dashboards will be ready in one minute, it happens only for the first start)
-   - `yarn start`
-
+    - `yarn start`
 ### Notes
 - to clear all dependencies, use `yarn osd clear`
 - to get values for the 5th and 6th steps, ask administrator for them
