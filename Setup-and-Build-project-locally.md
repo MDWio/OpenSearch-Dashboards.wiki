@@ -3,7 +3,7 @@
    * `git clone https://github.com/MDWio/OpenSearch-Dashboards.git`
 2. Move to the project's directory
    * `cd OpenSearch-Dashboards`
-3. Switch to dev branch
+3. Switch to dev branch (current version 1.3.2)
    * `git checkout dev`
 4. Switch to supported node version
    * `nvm use`
@@ -14,12 +14,15 @@
 8. Setup opensearch-dashboards-plugin for local development
    - `cd plugins/`
    - `git clone https://github.com/opensearch-project/security-dashboards-plugin.git`
-   - `cd security-dashboards-plugin`
-   - `yarn build`
-9. Install dependencies
-   - move to root directory `cd ../..` 
-   - `yarn osd bootstrap`
-10. Run the project (for the first run it compiles bundles, so the Dashboards will be ready in one minute, it happens only for the first start)
+   - `git checkout 2488aa2a` - switch to 1.3.2 version
+9. Setup dashboards-reporting for local development
+   - `cd plugins/`
+   - `git clone https://github.com/opensearch-project/dashboards-reporting.git`
+   - `git checkout 7a850c20` - switch to 1.3.2 version
+10. Install dependencies
+    - move to root directory `cd ../..` 
+    - `yarn osd bootstrap`
+11. Run the project (for the first run it compiles bundles, so the Dashboards will be ready in one minute, it happens only for the first start)
     - `yarn start`
 ### Notes
 - to clear all dependencies, use `yarn osd clear`
