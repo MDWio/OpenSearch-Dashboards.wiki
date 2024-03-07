@@ -13,10 +13,12 @@
 7. Setup opensearch-dashboards-plugin for local development
    - `cd plugins/`
    - `git clone https://github.com/opensearch-project/security-dashboards-plugin.git`
+   - `cd security-dashboard-plugin`
    - `git checkout 2488aa2a` - switch to 1.3.2 version
 8. Setup dashboards-reporting for local development
-   - `cd plugins/`
+   - `cd ../` - go back to plugins folder
    - `git clone https://github.com/opensearch-project/dashboards-reporting.git`
+   - `cd dashboards-reporting`
    - `git checkout 7a850c20` - switch to 1.3.2 version
 9. Install dependencies
     - `cd ../..` - move to root directory 
