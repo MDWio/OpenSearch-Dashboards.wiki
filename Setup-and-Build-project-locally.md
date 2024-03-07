@@ -1,3 +1,6 @@
+### Prerequisite
+1. Install Python 3.10.*
+
 ### Setup Project
 1. Clone the project
    * `git clone https://github.com/MDWio/OpenSearch-Dashboards.git`
